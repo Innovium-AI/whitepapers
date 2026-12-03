@@ -2,7 +2,7 @@
 
 Official whitepapers and research publications from InnoviumAI.
 
-Published at https://crcinnovium.github.io/whitepapers/ using GitHub Pages
+Published at https://innovium-ai.github.io/whitepapers/ using GitHub Pages
 from `main/docs`. Shared Jekyll layouts provide the library and publication pages.
 
 ## Adding publications
