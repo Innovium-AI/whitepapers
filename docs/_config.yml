@@ -1,6 +1,6 @@
 title: InnoviumAI Research Publications
 description: Studies, technical reports and whitepapers from InnoviumAI.
-url: https://crcinnovium.github.io
+url: https://innovium-ai.github.io
 baseurl: /whitepapers
 markdown: kramdown
 exclude:
